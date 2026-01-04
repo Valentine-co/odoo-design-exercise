@@ -1,0 +1,43 @@
+body {
+  font-family: $font-main;
+  color: #7B899D;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  letter-spacing: 0.4px;
+  margin: 0;
+}
+
+
+.d-flex img {
+    width: 100%;
+    height: auto;
+}
+
+.title-custom {
+  color: #162C5B;
+  font-weight: 500;
+}
+
+.img {
+  position: relative;
+
+  .btn-play {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+  }
+}
+
+
+.bg-green {
+  background-color: $color-green;
+}
+.green {
+  color: $color-green;
+}
+.bg-yellow {
+  background-color: $color-yellow;
+}
+.yellow {
+  color: $color-yellow;
+}

@@ -1,0 +1,59 @@
+.btn {
+  padding: 0.7rem 2rem ;
+}
+
+.btn-secondary {
+  @extend .btn-primary;
+  background-color: #fff;
+  color: $dark;
+  border: none;
+}
+
+.btn-icon {
+  i {
+    margin-left: 7px;
+  }
+}
+
+.btn-cart {
+  @extend .btn-primary;
+
+  line-height: 40px;
+  background-color: #fff;
+
+  svg {
+    margin-right: 7px;
+  }
+}
+
+.btn-signin {
+  line-height: 2.5;
+  color: #fff;
+}
+
+.btn-play {
+  @extend .btn;
+
+  background-color: #fff;
+  border: 1px solid #eee;
+}
+
+.link-custom {
+  text-decoration: none;
+  color: $primary;
+  padding-bottom: 2px;
+  border-bottom: 2px dotted $primary;
+}
+
+.link-blue {
+  text-decoration: none;
+  padding-bottom: 2px;
+  color: $primary;
+  border-bottom: 2px solid $primary;
+}
+
+.link-dark {
+  @extend .link-blue;
+  color: $dark;
+  border-bottom: 2px solid $dark;
+}
